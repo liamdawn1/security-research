@@ -1,0 +1,5 @@
+CN = Report Intermediate CA
+error 25 at 2 depth lookup: path length constraint exceeded
+CN = Report Root CA
+error 25 at 3 depth lookup: path length constraint exceeded
+error /home/liam/report/pki/leaf_from_sub.pem: verification failed

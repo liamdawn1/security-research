@@ -1,0 +1,17 @@
+verify ok=0
+verify error=25 depth=2 (path length constraint exceeded)
+Built chain length: 4
+Chain[0]: /CN=Report Leaf
+  basicConstraints: CA=0
+  pathLenConstraint: (absent)
+Chain[1]: /CN=Report SubCA
+  basicConstraints: CA=255
+  pathLenConstraint: (absent)
+Chain[2]: /CN=Report Intermediate CA
+  basicConstraints: CA=255
+  pathLenConstraint (dec): 0
+  ASN1_INTEGER_get(pathLen) -> 0
+Chain[3]: /CN=Report Root CA
+  basicConstraints: CA=255
+  pathLenConstraint (dec): 0
+  ASN1_INTEGER_get(pathLen) -> 0

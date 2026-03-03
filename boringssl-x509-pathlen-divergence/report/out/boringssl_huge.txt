@@ -1,0 +1,16 @@
+verify ok=1
+Built chain length: 4
+Chain[0]: /CN=Report Leaf
+  basicConstraints: CA=0
+  pathLenConstraint: (absent)
+Chain[1]: /CN=Report SubCA
+  basicConstraints: CA=255
+  pathLenConstraint: (absent)
+Chain[2]: /CN=Report Intermediate CA
+  basicConstraints: CA=255
+  pathLenConstraint (dec): 452312848583266388373324160190187140051835877600158453279131187530910662655
+  ASN1_INTEGER_get(pathLen) -> -1
+Chain[3]: /CN=Report Root CA
+  basicConstraints: CA=255
+  pathLenConstraint (dec): 0
+  ASN1_INTEGER_get(pathLen) -> 0
